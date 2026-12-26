@@ -1,5 +1,5 @@
 <a href="https://vata.is-a.dev">
-  <img src="./assets/banner.webp" alt="VATA — Valentín Tamola · Full Stack Developer, IA & Automatización" width="100%" />
+  <picture><source srcset="./assets/banner.avif" type="image/avif" /><img src="./assets/banner.jpg" alt="VATA — Valentín Tamola · Full Stack Developer, IA & Automatización" width="100%" /></picture>
 </a>
 
 <div align="center">
