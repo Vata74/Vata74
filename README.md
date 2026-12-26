@@ -95,12 +95,12 @@ const vata = {
 ## 🛤️ Recorrido
 
 ```
-2026 ─ hoy    ▸ Desarrollador de IA & Automatización ··· Foca Software
-2026          ▸ Senior AI Quality Auditor ·············· Anyone AI
+2026 ─ hoy    ▸ Desarrollador de IA & Automatización ···· Foca Software
+2026          ▸ Senior AI Quality Auditor ··············· Anyone AI
 2024 ─ 2026   ▸ Programador Full Stack · Tech Lead ······ Nogadev
-2024          ▸ Analista Funcional ····················· Foca Software
+2024          ▸ Analista Funcional ······················ Foca Software
 2023 ─ 2024   ▸ Backend Node.js & Soporte de Chatbot ···· RST Argentina
-2022 ─ 2024   ▸ Tecnicatura Universitaria en Programación ··· UTN
+2022 ─ 2024   ▸ Tecnicatura en Programación ············· UTN
 ```
 
 ## 🏆 Reconocimientos
