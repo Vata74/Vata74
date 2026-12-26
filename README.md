@@ -35,7 +35,7 @@ const vata = {
   <tr>
     <td width="50%" valign="top">
       <a href="https://vata.is-a.dev/works/bigotes-issue-finder"><img src="./assets/bigotes-issue-finder.webp" alt="Bigotes" /></a>
-      <h3>🐱 Bigotes</h3>
+      <h3>🦭 Bigotes</h3>
       <sub><b>Foca Software · 2026</b> · Python · FastAPI · React · OpenAI · bge-m3 · Ollama</sub>
       <p>Buscador de incidencias con IA para soporte. Contás el problema en una conversación y busca en años de historial si ya pasó, con el ticket y cómo se resolvió. Búsqueda híbrida + verificación de cada candidato con LLM: <b>nada sin un ticket o una página real</b>.</p>
       <code>+30.000 incidencias indexadas</code>
